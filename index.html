@@ -7,21 +7,22 @@
   <title>Завертини &lt;3</title>
   <style>
     :root {
-      --bg: #090711;
-      --panel: rgba(25, 19, 39, .78);
-      --purple: #a66cff;
-      --pink: #e2a7ff;
-      --muted: #b7abc9;
-      --line: rgba(177, 117, 255, .24);
+      --bg: #050b18;
+      --panel: rgba(10, 25, 47, .82);
+      --purple: #63d9ff;
+      --pink: #b7f1ff;
+      --muted: #a9bfd5;
+      --line: rgba(104, 196, 255, .25);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       min-height: 100vh;
-      color: #f7f1ff;
+      color: #edf7ff;
       background:
-        radial-gradient(ellipse at 15% 10%, rgba(108, 48, 170, .22), transparent 35%),
-        radial-gradient(ellipse at 90% 45%, rgba(70, 42, 130, .18), transparent 38%),
+        radial-gradient(ellipse at 12% 12%, rgba(35, 120, 190, .30), transparent 36%),
+        radial-gradient(ellipse at 88% 38%, rgba(30, 75, 145, .27), transparent 40%),
+        radial-gradient(ellipse at 52% 88%, rgba(16, 145, 160, .13), transparent 42%),
         var(--bg);
       font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
       overflow-x: hidden;
@@ -29,16 +30,17 @@
     body::before {
       content: "";
       position: fixed; inset: 0; pointer-events: none; z-index: -1;
-      opacity: .16;
-      background-image: radial-gradient(#d7baff 1px, transparent 1px);
-      background-size: 38px 38px;
+      opacity: .34;
+      background-image: radial-gradient(#d9f5ff 1px, transparent 1px), radial-gradient(rgba(111, 202, 255, .8) 1px, transparent 1px);
+      background-size: 43px 43px, 71px 71px;
+      background-position: 0 0, 19px 27px;
       mask-image: linear-gradient(to bottom, black, transparent 85%);
     }
     a { color: inherit; text-decoration: none; }
     .wrap { width: min(1100px, calc(100% - 40px)); margin: auto; }
     header {
       position: sticky; top: 0; z-index: 10;
-      background: rgba(9, 7, 17, .78);
+      background: rgba(5, 11, 24, .82);
       backdrop-filter: blur(16px);
       border-bottom: 1px solid var(--line);
     }
@@ -53,17 +55,17 @@
     .hero-inner { max-width: 760px; }
     .eyebrow {
       display: inline-flex; gap: 9px; align-items: center;
-      border: 1px solid var(--line); background: rgba(35, 22, 53, .6);
-      padding: 9px 15px; border-radius: 999px; color: #d7c3ef;
+      border: 1px solid var(--line); background: rgba(13, 35, 58, .72);
+      padding: 9px 15px; border-radius: 999px; color: #c5eaff;
       font-size: 12px; letter-spacing: .13em; text-transform: uppercase;
     }
     .spark { color: var(--pink); text-shadow: 0 0 12px var(--purple); }
     h1 {
       font-size: clamp(52px, 11vw, 112px); line-height: .98;
       margin: 28px 0 20px; font-weight: 950; letter-spacing: -.065em;
-      background: linear-gradient(110deg, #fff 12%, #d7b2ff 48%, #9a5aff 85%);
+      background: linear-gradient(110deg, #ffffff 8%, #a9eaff 48%, #5fbcff 85%);
       -webkit-background-clip: text; background-clip: text; color: transparent;
-      filter: drop-shadow(0 0 28px rgba(155, 83, 255, .22));
+      filter: drop-shadow(0 0 28px rgba(66, 177, 255, .28));
     }
     .hero p { color: var(--muted); font-size: clamp(16px, 2.4vw, 20px); line-height: 1.7; max-width: 570px; margin: 0 auto 30px; }
     .actions { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
@@ -72,14 +74,14 @@
       padding: 13px 21px; border-radius: 13px; font-weight: 750; font-size: 14px;
       border: 1px solid var(--line); transition: .2s ease;
     }
-    .btn.primary { color: #160c24; background: linear-gradient(120deg, #d9b6ff, #9d62ff); border: 0; box-shadow: 0 8px 30px #8d48e944; }
+    .btn.primary { color: #041522; background: linear-gradient(120deg, #c2f2ff, #55bfff); border: 0; box-shadow: 0 8px 30px #299ce944; }
     .btn.secondary { background: rgba(255,255,255,.035); color: #eee3ff; }
     .btn:hover { transform: translateY(-3px); filter: brightness(1.12); }
     .orb {
       position: absolute; width: 260px; height: 260px; border-radius: 50%;
-      background: #8e42e8; filter: blur(100px); opacity: .15; pointer-events: none;
+      background: #2b9bdb; filter: blur(100px); opacity: .22; pointer-events: none;
     }
-    .orb.one { top: 14%; left: -100px; } .orb.two { right: -120px; bottom: 8%; background: #d05bff; }
+    .orb.one { top: 14%; left: -100px; } .orb.two { right: -120px; bottom: 8%; background: #18c4c7; }
     section { padding: 72px 0; }
     .section-head { margin-bottom: 28px; }
     .kicker { color: var(--purple); font-size: 11px; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; margin-bottom: 10px; }
@@ -88,31 +90,25 @@
     .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
     .card {
       border: 1px solid var(--line); border-radius: 20px; padding: 24px;
-      background: linear-gradient(145deg, rgba(35, 25, 52, .82), rgba(16, 13, 25, .88));
+      background: linear-gradient(145deg, rgba(15, 36, 61, .88), rgba(7, 16, 31, .92));
       box-shadow: 0 15px 50px rgba(0,0,0,.12);
     }
     .card .icon { font-size: 27px; margin-bottom: 17px; }
     .card h3 { font-size: 18px; margin-bottom: 9px; }
     .card p { color: var(--muted); line-height: 1.65; font-size: 14px; }
     .music-list { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
-    .tag { border: 1px solid var(--line); color: #dfcdf8; padding: 9px 13px; border-radius: 999px; font-size: 13px; background: #ffffff08; }
+    .tag { border: 1px solid var(--line); color: #c9efff; padding: 9px 13px; border-radius: 999px; font-size: 13px; background: #ffffff08; }
     .stream {
       display: flex; align-items: center; justify-content: space-between; gap: 24px;
-      background: linear-gradient(110deg, rgba(86, 42, 132, .35), rgba(25, 18, 38, .9));
+      background: linear-gradient(110deg, rgba(24, 104, 151, .35), rgba(8, 24, 43, .92));
     }
     .live { color: #ff9acb; font-size: 12px; font-weight: 800; letter-spacing: .15em; }
     .live::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #ff69a9; margin: 0 9px 1px 0; box-shadow: 0 0 12px #ff69a9; }
-    .cat { font-size: 74px; line-height: 1; filter: drop-shadow(0 0 24px #a45bff66); }
+    .cat { font-size: 74px; line-height: 1; filter: drop-shadow(0 0 24px #3abfff66); }
     .socials { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
     .socials a { min-width: 130px; }
     footer { border-top: 1px solid var(--line); padding: 28px 0 38px; color: #8e819f; font-size: 13px; text-align: center; }
     footer span { color: var(--pink); }
-
-
-    .review-empty { background: linear-gradient(125deg, rgba(47, 29, 68, .88), rgba(17, 14, 27, .92)); }
-    .review-empty .icon { font-size: 32px; }
-    .review-empty h3 { font-size: 20px; margin-bottom: 10px; }
-    .review-empty p { max-width: 700px; color: var(--muted); line-height: 1.7; font-size: 14px; }
     .game-card { padding: 12px; overflow: hidden; }
     .game-art {
       min-height: 210px; border-radius: 13px; overflow: hidden; position: relative;
@@ -171,37 +167,15 @@
       background: linear-gradient(135deg, #23352e, #111b20);
     }
     .repo-art .game-title { color: #d7ffd9; text-shadow: 0 0 18px #9dffb455; }
+    .kittycity-art {
+      background:
+        radial-gradient(circle at 75% 18%, rgba(255, 230, 160, .42), transparent 19%),
+        linear-gradient(150deg, #7a9b91 0%, #496f68 48%, #253d3b 100%);
+    }
+    .kittycity-art::before { background: linear-gradient(135deg, #52796b, #263f3b); }
+    .kittycity-art .game-title { color: #fff0c8; text-shadow: 0 0 18px #ffe4a855; }
 
     .game-meta { padding: 17px 10px 10px; }
-
-
-    .review-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
-    .review-form-card form { display: grid; gap: 10px; }
-    .review-form-card label { color: #d9c8ef; font-size: 13px; font-weight: 700; margin-top: 7px; }
-    .review-form-card input, .review-form-card select, .review-form-card textarea,
-    .track-row input, .track-row select {
-      width: 100%; min-width: 0; padding: 12px 13px; border-radius: 11px;
-      color: #f7f1ff; background: rgba(8, 6, 15, .72); border: 1px solid var(--line);
-      font: inherit; outline: none;
-    }
-    .review-form-card input:focus, .review-form-card select:focus, .review-form-card textarea:focus,
-
-    .review-form-card select option { background: #171020; }
-    .form-hint { color: var(--muted); font-size: 12px; line-height: 1.6; margin: 8px 0 12px; }
-    .review-feed { display: grid; gap: 18px; }
-    .review-item { border-top: 1px solid var(--line); padding: 15px 0; }
-    .review-item:first-child { border-top: 0; }
-    .review-item h4 { font-size: 17px; margin-bottom: 5px; }
-    .review-score { color: var(--pink); font-weight: 850; }
-    .review-tracks { margin: 10px 0; display: grid; gap: 6px; }
-    .review-track-line { display: flex; justify-content: space-between; gap: 12px; color: var(--muted); font-size: 13px; }
-    .track-row { display: grid; grid-template-columns: 1fr 105px 38px; gap: 7px; margin: 8px 0; }
-    .track-row button { border: 1px solid var(--line); border-radius: 10px; color: #f7f1ff; background: #21172e; cursor: pointer; }
-    [hidden] { display: none !important; }
-    @media (max-width: 760px) {
-      .review-layout { grid-template-columns: 1fr; }
-      .track-row { grid-template-columns: 1fr 90px 36px; }
-    }
 
     @media (max-width: 760px) {
       .nav { padding: 14px 0; align-items: flex-start; flex-direction: column; }
@@ -226,7 +200,6 @@
         <a href="#about">Обо мне</a>
         <a href="#music">Музыка</a>
         <a href="#games">Игры</a>
-        <a href="#reviews">Рецензии</a>
         <a href="#streams">Стримы</a>
         <a href="#links">Ссылки</a>
       </nav>
@@ -257,7 +230,7 @@
         <div class="grid">
           <article class="card"><div class="icon">🎮</div><h3>Игры</h3><p>Люблю игровые миры, атмосферные истории и прохождения, которыми хочется делиться.</p></article>
           <article class="card"><div class="icon">🎧</div><h3>Музыка</h3><p>Музыка всегда рядом — от любимых треков до собственных идей и экспериментов.</p></article>
-          <article class="card"><div class="icon">💜</div><h3>Мой вайб</h3><p>Фиолетовый неон, тёмная эстетика, уют и коты. Здесь всё немного по-своему.</p></article>
+          <article class="card"><div class="icon">🌌</div><h3>Мой вайб</h3><p>Космос, звёзды, глубокие оттенки ночного неба, уют и коты. Здесь всё немного по-своему.</p></article>
         </div>
       </div>
     </section>
@@ -287,7 +260,7 @@
       <div class="wrap">
         <div class="section-head">
           <div class="kicker">03 / игровые миры</div>
-          <h2>Мои игры</h2>
+          <h2>Игровой апокалипсис</h2>
           <p class="sub">Игры, которые оставили впечатление.</p>
         </div>
         <div class="grid">
@@ -354,6 +327,52 @@
             </div>
           </article>
           <article class="card game-card">
+            <div class="game-art kittycity-art" aria-label="Little Kitty, Big City — игровая карточка">
+              <span class="game-moon">✦</span>
+              <span class="game-title">LITTLE KITTY,<br>BIG CITY</span>
+              <span class="game-cat">🐈</span>
+            </div>
+            <div class="game-meta">
+              <h3>Little Kitty, Big City</h3>
+              <div class="music-list">
+                <span class="tag">Пройдено</span>
+                <span class="tag">Любимая игра</span>
+                <span class="tag">10/10</span>
+              </div>
+              <p style="margin-top:13px;">Одна из любимых игр Завертини.</p>
+            </div>
+          </article>
+          <article class="card game-card">
+            <div class="game-art" style="background:linear-gradient(145deg,#17243c,#405477 52%,#a7b5c8);" aria-label="Among the Sleep — игровая карточка">
+              <span class="game-moon">☾</span>
+              <span class="game-title">AMONG<br>THE SLEEP</span>
+              <span class="game-cat">🧸</span>
+            </div>
+            <div class="game-meta">
+              <h3>Among the Sleep</h3>
+              <div class="music-list">
+                <span class="tag">Пройдено</span>
+                <span class="tag">6/10</span>
+              </div>
+              <p style="margin-top:13px;">Пройдена. Моя оценка — 6 из 10.</p>
+            </div>
+          </article>
+          <article class="card game-card">
+            <div class="game-art" style="background:linear-gradient(145deg,#173b39,#286d62 52%,#b5a56a);" aria-label="Light Up The Town — игровая карточка">
+              <span class="game-moon">✦</span>
+              <span class="game-title">LIGHT UP<br>THE TOWN</span>
+              <span class="game-cat">🏘️</span>
+            </div>
+            <div class="game-meta">
+              <h3>Light Up The Town</h3>
+              <div class="music-list">
+                <span class="tag">Прохожу</span>
+                <span class="tag">8/10</span>
+              </div>
+              <p style="margin-top:13px;">Сейчас прохожу. Моя оценка — 8 из 10.</p>
+            </div>
+          </article>
+          <article class="card game-card">
             <div class="game-art repo-art" aria-label="R.E.P.O. — игровая карточка">
               <span class="game-moon">✦</span>
               <span class="game-title">R.E.P.O.</span>
@@ -375,7 +394,7 @@
     <section id="streams">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">03 / эфир</div>
+          <div class="kicker">04 / эфир</div>
           <h2>Стримы</h2>
           <p class="sub">Залетай на трансляции — будем играть и общаться.</p>
         </div>
@@ -391,73 +410,10 @@
       </div>
     </section>
 
-
-    <section id="reviews">
+<section id="links">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">05 / музыкальный дневник</div>
-          <h2>Рецензии сообщества</h2>
-          <p class="sub">Слушаем, обсуждаем и оцениваем музыку вместе.</p>
-        </div>
-
-        <div class="grid review-layout">
-          <article class="card review-form-card">
-            <div class="icon">✍️</div>
-            <h3>Оставить рецензию</h3>
-            <form id="reviewForm">
-              <label for="reviewNickname">Твой ник</label>
-              <input id="reviewNickname" maxlength="30" required placeholder="Например, musiccat">
-              <label for="reviewType">Что оцениваем?</label>
-              <select id="reviewType">
-                <option value="track">Один трек</option>
-                <option value="album">Альбом целиком</option>
-              </select>
-              <label for="reviewTitle" id="titleLabel">Название трека</label>
-              <input id="reviewTitle" maxlength="100" required placeholder="Название">
-              <label for="reviewArtist">Исполнитель</label>
-              <input id="reviewArtist" maxlength="100" required placeholder="Имя исполнителя">
-              <div id="singleRatingWrap">
-                <label for="reviewRating">Оценка трека</label>
-                <select id="reviewRating" required>
-                  <option value="">Выбери оценку</option>
-                  <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
-                  <option>6</option><option>7</option><option>8</option><option>9</option><option>10</option>
-                </select>
-              </div>
-              <div id="albumTracksWrap" hidden>
-                <label>Оценки песен по отдельности</label>
-                <p class="form-hint">Добавь песни альбома и поставь каждой оценку от 1 до 10.</p>
-                <div id="albumTracks"></div>
-                <button class="btn secondary" type="button" id="addTrackBtn">＋ Добавить песню</button>
-                <label for="albumRating">Общая оценка альбома</label>
-                <select id="albumRating">
-                  <option value="">Выбери оценку</option>
-                  <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
-                  <option>6</option><option>7</option><option>8</option><option>9</option><option>10</option>
-                </select>
-              </div>
-              <label for="reviewBody">Твоя рецензия</label>
-              <textarea id="reviewBody" maxlength="2500" required rows="5" placeholder="Расскажи, что понравилось, какая атмосфера и чем запомнился релиз..."></textarea>
-              <button class="btn primary" type="submit">Опубликовать рецензию</button>
-              <p class="form-hint" id="reviewFormMessage" aria-live="polite">Не указывай личные данные. На сайте будет виден только твой ник.</p>
-            </form>
-          </article>
-
-          <div class="review-feed">
-            <div class="card">
-              <h3>Опубликованные рецензии</h3>
-              <p class="form-hint">Рецензии публикуются сразу после отправки.</p>
-              <div id="publishedReviews"><p class="form-hint">Подключи базу данных Supabase, чтобы загружать рецензии сообщества.</p></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="links">
-      <div class="wrap">
-        <div class="section-head">
-          <div class="kicker">04 / где меня найти</div>
+          <div class="kicker">05 / где меня найти</div>
           <h2>Мои ссылки</h2>
           <p class="sub">Добавь адреса своих страниц вместо заглушек.</p>
         </div>
@@ -470,7 +426,7 @@
             <a class="btn secondary" href="https://www.instagram.com/zavertini_cats?igsh=ankwemhzdGVqdnJp" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
             <a class="btn secondary" href="https://vk.ru/club235138470" target="_blank" rel="noopener noreferrer">ВКонтакте ↗</a>
           </div>
-          <p style="margin-top:18px;">Все твои площадки собраны здесь 💜</p>
+          <p style="margin-top:18px;">Все твои площадки собраны здесь 🌌</p>
         </div>
       </div>
     </section>
@@ -479,130 +435,5 @@
   <footer>
     Сделано с <span>♥</span> для Завертини · 2026
   </footer>
-
-  <!-- Supabase connection: add your Project URL and anon/publishable key after creating the project. -->
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script>
-    // Заполни эти два значения из Supabase: Project Settings -> API.
-    // Используй только anon/publishable key. Никогда не вставляй service_role key в сайт.
-    const SUPABASE_URL = "ВСТАВЬТЕ_SUPABASE_PROJECT_URL";
-    const SUPABASE_ANON_KEY = "ВСТАВЬТЕ_SUPABASE_ANON_KEY";
-    const supabaseReady = window.supabase &&
-      SUPABASE_URL.startsWith("https://") &&
-      !SUPABASE_URL.includes("ВСТАВЬТЕ_") &&
-      SUPABASE_ANON_KEY && !SUPABASE_ANON_KEY.includes("ВСТАВЬТЕ_");
-    const db = supabaseReady ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
-
-    const $ = (id) => document.getElementById(id);
-    const formMessage = $("reviewFormMessage");
-    const reviewType = $("reviewType");
-    const albumTracks = $("albumTracks");
-
-    function addAlbumTrack(name = "", rating = "") {
-      const row = document.createElement("div");
-      row.className = "track-row";
-      row.innerHTML = '<input maxlength="100" aria-label="Название песни" placeholder="Название песни">' +
-        '<select aria-label="Оценка песни"><option value="">Оценка</option>' +
-        Array.from({length:10}, (_,i) => `<option value="${i+1}">${i+1}/10</option>`).join("") +
-        '</select><button type="button" aria-label="Удалить песню">×</button>';
-      row.querySelector("input").value = name;
-      row.querySelector("select").value = rating;
-      row.querySelector("button").addEventListener("click", () => row.remove());
-      albumTracks.appendChild(row);
-    }
-
-    $("addTrackBtn").addEventListener("click", () => addAlbumTrack());
-    reviewType.addEventListener("change", () => {
-      const isAlbum = reviewType.value === "album";
-      $("singleRatingWrap").hidden = isAlbum;
-      $("albumTracksWrap").hidden = !isAlbum;
-      $("reviewRating").required = !isAlbum;
-      $("albumRating").required = isAlbum;
-      $("titleLabel").textContent = isAlbum ? "Название альбома" : "Название трека";
-      $("reviewTitle").placeholder = isAlbum ? "Название альбома" : "Название трека";
-    });
-    addAlbumTrack();
-
-    function safeText(value) {
-      return String(value ?? "").replace(/[&<>"']/g, c => ({
-        "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"
-      }[c]));
-    }
-
-    function renderReview(review) {
-      const tracks = Array.isArray(review.track_ratings) ? review.track_ratings : [];
-      const trackHtml = tracks.length ? '<div class="review-tracks">' + tracks.map(t =>
-        `<div class="review-track-line"><span>${safeText(t.title)}</span><b>${safeText(t.rating)}/10</b></div>`
-      ).join("") + '</div>' : "";
-      return `<article class="review-item">
-        <h4>${safeText(review.title)} — ${safeText(review.artist)}</h4>
-        <div class="form-hint">${review.review_type === "album" ? "Альбом" : "Трек"} · ${safeText(review.nickname)}</div>
-        <div class="review-score">${safeText(review.rating)}/10</div>
-        ${trackHtml}
-        <p>${safeText(review.body).replace(/\n/g, "<br>")}</p>
-      </article>`;
-    }
-
-    async function loadPublished() {
-      if (!db) return;
-      const { data, error } = await db.from("review_submissions")
-        .select("*").eq("status", "published").order("created_at", {ascending:false});
-      if (error) {
-        $("publishedReviews").textContent = "Не удалось загрузить рецензии. Проверь настройки Supabase.";
-        return;
-      }
-      $("publishedReviews").innerHTML = data.length ? data.map(r => renderReview(r)).join("") :
-        '<p class="form-hint">Пока нет опубликованных рецензий. Стань первым!</p>';
-    }
-
-    $("reviewForm").addEventListener("submit", async (event) => {
-      event.preventDefault();
-      if (!db) {
-        formMessage.textContent = "Чтобы публиковать рецензии, сначала подключи Supabase в настройках сайта.";
-        return;
-      }
-      const isAlbum = reviewType.value === "album";
-      const trackRatings = isAlbum ? [...albumTracks.querySelectorAll(".track-row")].map(row => ({
-        title: row.querySelector("input").value.trim(),
-        rating: Number(row.querySelector("select").value)
-      })).filter(t => t.title && t.rating >= 1 && t.rating <= 10) : [];
-      if (isAlbum && !trackRatings.length) {
-        formMessage.textContent = "Добавь хотя бы одну песню и поставь ей оценку.";
-        return;
-      }
-      const rating = Number(isAlbum ? $("albumRating").value : $("reviewRating").value);
-      if (!rating || rating < 1 || rating > 10) {
-        formMessage.textContent = "Выбери оценку от 1 до 10.";
-        return;
-      }
-      const payload = {
-        nickname: $("reviewNickname").value.trim(),
-        review_type: reviewType.value,
-        title: $("reviewTitle").value.trim(),
-        artist: $("reviewArtist").value.trim(),
-        rating,
-        body: $("reviewBody").value.trim(),
-        track_ratings: trackRatings,
-        status: "published"
-      };
-      const submit = event.submitter;
-      submit.disabled = true;
-      formMessage.textContent = "Публикуем рецензию...";
-      const { error } = await db.from("review_submissions").insert(payload);
-      submit.disabled = false;
-      if (error) {
-        formMessage.textContent = "Не получилось отправить. Проверь подключение и SQL-настройки Supabase.";
-      } else {
-        $("reviewForm").reset();
-        albumTracks.innerHTML = "";
-        addAlbumTrack();
-        reviewType.dispatchEvent(new Event("change"));
-        formMessage.textContent = "Готово! Рецензия опубликована.";
-      }
-    });
-
-    if (db) loadPublished();
-  </script>
-
 </body>
 </html>
